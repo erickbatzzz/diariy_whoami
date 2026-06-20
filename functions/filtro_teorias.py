@@ -8,9 +8,9 @@ diccionario={
     "aislado":"Durkheim",
     "apariencia":"Goffman",
     "disciplina":"Weber",
-    "Rutina":"Goffman",
-    "Hipocrecia":"Goffman",
-    "Amor":"Bauman"
+    "rutina":"Goffman",
+    "hipocresia":"Goffman",
+    "amor":"Bauman"
 }
 
 
