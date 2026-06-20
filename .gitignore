@@ -1,3 +1,15 @@
-venv/
+# Python
 __pycache__/
+*.pyc
+
+# Entorno virtual
+venv/
+
+# Bases de datos
 *.db
+
+# Archivos temporales
+*.log
+
+# Geany
+*.geany
