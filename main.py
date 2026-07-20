@@ -1,7 +1,16 @@
 from functions.filtro_teorias import leer_teoria
+from database.connection import guardar_entrada
+import datetime
 
-texto = input("cuéntame tu día: ")
+fecha = datetime.date.today()
 
-resultado = leer_teoria(texto)
+emocion = input("Hola, ¿cómo te sientes hoy?: ")
 
-print(resultado)
+relato = input("Cúentame, ¿Qué pasó?: ")
+
+teoria = leer_teoria(relato)
+teorias_str = ",".join(teoria)
+
+guardar_entrada(fecha, emocion, relato, teorias_str)
+
+print(teoria)
